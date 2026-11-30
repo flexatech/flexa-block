@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Flexa Block – Blocks, Page Builder & AI Agents (MCP)
  * Description:       Lightweight, customizable blocks for building WordPress sites, plus an optional MCP module so AI agents can read your design and draft pages.
- * Version:           2.0.2
+ * Version:           2.0.3
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Flexa Tech
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'FLEXA_BLOCK_VER', '2.0.2' );
+define( 'FLEXA_BLOCK_VER', '2.0.3' );
 define( 'FLEXA_BLOCK_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FLEXA_BLOCK_URL', plugin_dir_url( __FILE__ ) );
 define( 'FLEXA_BLOCK_BASENAME', plugin_basename( __FILE__ ) );

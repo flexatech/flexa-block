@@ -5,7 +5,7 @@ Tags: blocks, block editor, fse, container, layout
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.2
+Stable tag: 2.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -193,6 +193,10 @@ The photographs and illustrations shown in the plugin screenshots are for demons
 
 == Changelog ==
 
+= 2.0.3 =
+* Tested with WordPress 7.2.
+* Cleared a Plugin Check warning about a hook name. The hook was already prefixed, so nothing changes on your site.
+
 = 2.0.2 =
 * The plugin is now called "Flexa Block – Blocks, Page Builder & AI Agents (MCP)", and its short description mentions the optional MCP module. No code changes.
 
@@ -306,6 +310,9 @@ The photographs and illustrations shown in the plugin screenshots are for demons
 * Initial release with the Container block.
 
 == Upgrade Notice ==
+
+= 2.0.3 =
+Marks the plugin as tested with WordPress 7.2. Nothing about how your site behaves changes.
 
 = 2.0.2 =
 New plugin name and description only. Nothing about how your site behaves changes.
