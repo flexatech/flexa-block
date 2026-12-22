@@ -155,6 +155,25 @@ function flexa_block_init() {
 add_action( 'plugins_loaded', 'flexa_block_init' );
 
 /**
+ * Load the bundled translations (languages/).
+ *
+ * A WordPress.org language pack in wp-content/languages/plugins, when
+ * installed, is left for WordPress to load instead. load_textdomain() rather
+ * than load_plugin_textdomain(), which Plugin Check flags on WordPress.org.
+ */
+function flexa_block_load_textdomain() {
+	$locale = determine_locale();
+	if ( is_readable( WP_LANG_DIR . '/plugins/flexa-block-' . $locale . '.mo' ) ) {
+		return;
+	}
+	$mofile = FLEXA_BLOCK_DIR . 'languages/flexa-block-' . $locale . '.mo';
+	if ( is_readable( $mofile ) ) {
+		load_textdomain( 'flexa-block', $mofile );
+	}
+}
+add_action( 'init', 'flexa_block_load_textdomain', 1 );
+
+/**
  * Load the MCP settings store and the module's activity log.
  *
  * Reached from three places that can all be true of one request, so it keeps
